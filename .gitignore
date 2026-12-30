@@ -8,6 +8,9 @@ ENV/
 data/
 datasets/
 
+# Salidas generadas por ejercicios adicionales
+exercises/**/outputs/
+
 # Pesos y artefactos del modelo
 *.pt
 *.pth

@@ -62,6 +62,10 @@ The fully connected network flattens each image into 784 values. Two hidden laye
 - [app.py](app.py) connects the drawing canvas to image preprocessing and inference.
 - [requirements.txt](requirements.txt) lists the Python dependencies.
 
+## Additional exercises
+
+- [Confusion matrix](exercises/confusion-matrix/README.md) — evaluate saved weights on the MNIST test set and inspect per-digit errors without retraining.
+
 ## Next experiments
 
 - [ ] Record a reproducible baseline and inspect commonly confused digits.
