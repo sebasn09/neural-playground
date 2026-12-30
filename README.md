@@ -66,6 +66,8 @@ The fully connected network flattens each image into 784 values. Two hidden laye
 
 - [Confusion matrix](exercises/confusion-matrix/README.md) — evaluate saved weights on the MNIST test set and inspect per-digit errors without retraining.
 - [Fashion-MNIST clothing classification](exercises/fashion-mnist/README.md) — reuse the same 784 → 128 → 64 → 10 network to train and predict 10 clothing categories.
+- [Learning rate comparison](exercises/learning-rate/README.md) — compare loss and accuracy curves under controlled settings.
+- [Validation and overfitting](exercises/validation-overfitting/README.md) — separate train and validation splits, track overfitting and apply early stopping.
 
 ## Next experiments
 
