@@ -1,0 +1,37 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Conjuntos de datos
+data/
+datasets/
+
+# Pesos y artefactos del modelo
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Cachés de Python y herramientas
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Archivos temporales y del sistema
+*.tmp
+*.temp
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+
+# Entornos de Streamlit / IDEs
+.streamlit/
+.vscode/
+.idea/
